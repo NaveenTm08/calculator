@@ -1,7 +1,56 @@
+body{
+    background-color: black;
+}
 .innerdiv{
+    /* display: block; */
     border: 1px solid rgb(0, 108, 215);
     height: 100px;
+   
     text-align: center;
-    text-decoration: solid;
+    padding-top: 25px;
+    border-radius: 20px 0px 20px 0px;
+    background-color: rgb(0, 0, 0);
+ 
+}
+.innerdiv:hover{
+    background-color: rgb(50, 49, 49);
+}
+.innerdiv:active{
+    background-color: black;
+    color: rgb(233, 0, 0);
+}
+.container{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.row{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border: 2px rgb(242, 255, 0) solid;
+    background-color: rgba(139, 6, 6, 0.721);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-shadow: 0px 0px 50px 5px rgb(14, 0, 165);
     
 }
+#display{
+   text-align: right;
+   border-radius: 15px;
+   font-size: 50px;
+   color: rgb(255, 255, 255);
+   
+   
+   
+}
+h1{
+    background: repeating-radial-gradient(ellipse farthest-corner at center center, #CF0808 0%, #a9cf00 85%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.display{
+    background: #020024;
+background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+
